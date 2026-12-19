@@ -9,7 +9,7 @@ license=('MIT')
 makedepends=('go')
 depends=('pacman')
 source=("$pkgname-$pkgver.tar.gz::$url/archive/refs/tags/v$pkgver.tar.gz")
-sha256sums=('SKIP') # заменить на реальную сумму после публикации тега v$pkgver
+sha256sums=('d03fdfe3187f86e0ba68abf8702551c945e417e5f0ff1cead260fd6b6eb1cd87')
 
 prepare() {
   cd "$pkgname-$pkgver"
