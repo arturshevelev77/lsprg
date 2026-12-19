@@ -8,7 +8,7 @@ import (
 	"os"
 )
 
-const version = "0.2.0"
+const version = "1.1.0"
 
 func main() {
 	jsonOut := flag.Bool("json", false, "вывести результат в JSON")

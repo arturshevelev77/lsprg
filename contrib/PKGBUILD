@@ -1,6 +1,6 @@
 # Maintainer: noob-in-coding <https://github.com/arturshevelev77>
 pkgname=lsprg
-pkgver=0.2.0
+pkgver=1.1.0
 pkgrel=1
 pkgdesc="Fast pacman installed-package finder for the terminal"
 arch=('x86_64' 'aarch64')
